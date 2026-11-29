@@ -55,8 +55,6 @@ If you already had Java mods installed before adding this pack, ZombieBuddy will
 2. Keep holding until the **ZombieBuddy selection menu** appears.
 3. Select every new mod that shows as disabled, then continue loading.
 
-You only need to do this once, after installing the pack.
-
 ## Important notes
 
 - Use **True Ballistics Unofficial Update** (3838190887) only. Skip the original if Steam offers it.
