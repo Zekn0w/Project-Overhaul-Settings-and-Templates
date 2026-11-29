@@ -27,6 +27,7 @@ REMOVE FROM THE COLLECTION:
 
 FULL LIST (workshop ID, title, which versions use it):
 3619862853  ZombieBuddy  [all]
+3822594517  PeePee - The Performance Profiler  [all]
 3610677934  [41/42.21MP] Visible Casing Ejection Framework - Hot Brass  [all]
 3508537032  NeatUI Framework [B42]  [all]
 3825705636  Clothes HD  [all]
@@ -123,6 +124,7 @@ FULL LIST (workshop ID, title, which versions use it):
 3426448380  Immersive Suicide [B42/B41]  [all]
 3830018449  Better Context Menu Icons  [all]
 3077900375  Mod Update and Alert System  [all]
+2896041179  errorMagnifier  [all]
 2366717227  Swap It  [all]
 3641027178  [42] Rip All Button In context Menu  [all]
 3615422211  Use Items While Walking B42.22.2 STABLE MP  [all]
@@ -191,11 +193,9 @@ FULL LIST (workshop ID, title, which versions use it):
 3811483602  Zombie Dismemberment  [all]
 3778511497  Skully's Zombie Collision [B42.20+]  [all]
 3841767788  Build 42.22 Fix for Viewpoint Add-ons (Advanced Movement, Throwables, Recoil & ADS)  [all]
-3822594517  PeePee - The Performance Profiler  [PO SP, PO Light SP]
 3642084851  [B41/42] Minimal Sidebar (Auto Hide)  [PO SP, PO Light SP]
 3779201168  [B42]Mod Folders  [PO SP, PO Light SP]
 3423660713  Mod Load Order Sorter [b42]  [PO SP, PO Light SP]
 3808523638  ModSettingsManager  [PO SP, PO Light SP]
-2896041179  errorMagnifier  [PO SP, PO Light SP]
 3691686404  [B42] Living Hordes Beta 0.9 [Solo Only]  [PO SP, PO Light SP]
 3812702301  Project Viewpoint: Advanced Movement  [PO Light MP, PO Light SP]
