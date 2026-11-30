@@ -1,8 +1,10 @@
 PROJECT OVERHAUL - STEAM COLLECTION CONTENTS
 Collection: https://steamcommunity.com/sharedfiles/filedetails/?id=3832824182
-Total items: 173 (covers all 4 versions)
+Total items: 175 (covers all 4 versions)
 
 ADD TO THE COLLECTION:
+  3806944055  Project A-Life - Jeem Extension
+  3839386402  Project A-life Voices
   3840033079  Project Viewpoint - 3D Doors, Gates & Garages v42.22 (Updated)
   3616176188  GaelGunStore - Firearms pack
   3812612054  Project Viewpoint: Recoil & ADS
@@ -68,6 +70,8 @@ FULL LIST (workshop ID, title, which versions use it):
 3818359767  3D Helicopter Event (Project Viewpoint)  [all]
 2705406713  Military Tool Kit  [all]
 3803984183  Project A-Life [ALIFE NPCS]  [all]
+3806944055  Project A-Life - Jeem Extension  [all]
+3839386402  Project A-life Voices  [all]
 3402491515  Tsar's Common Library B42  [all]
 3828762413  Vehicles HD  [all]
 3809306528  Project Viewpoint  [all]
