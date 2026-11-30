@@ -6,7 +6,6 @@ ADD TO THE COLLECTION:
   3806944055  Project A-Life - Jeem Extension
   3839386402  Project A-life Voices
   3840033079  Project Viewpoint - 3D Doors, Gates & Garages v42.22 (Updated)
-  3616176188  GaelGunStore - Firearms pack
   3812612054  Project Viewpoint: Recoil & ADS
   3841767788  Build 42.22 Fix for Viewpoint Add-ons (Advanced Movement, Throwables, Recoil & ADS)
   3812702301  Project Viewpoint: Advanced Movement
@@ -23,7 +22,6 @@ REMOVE FROM THE COLLECTION:
   3677017550  Tactical Hold
   3807686870  [B42] ZombieBuddy Extensions
   3821185516  Size Matters
-  3820580321  Complete Vanilla Firearms Expansion
   3818859807  Project Viewpoint - 3D Doors, Gates & Garages
   3387539308  Auto Mechanics
 
@@ -123,7 +121,6 @@ FULL LIST (workshop ID, title, which versions use it):
 3819163031  Second Back Slot - Carry Two Weapons On Your Back  [all]
 2956146279  Rain Cleans Blood [B42.20 + MP]  [all]
 3820462383  Project Viewpoint - Actual Door Rattling  [all]
-3616176188  GaelGunStore - Firearms pack  [all]
 2920899878  [B41 / B42] Load All Magazines  [all]
 3813908957  Project Viewpoint: True Weathers & Lighting  [all]
 3815630947  Viewpoint Rolling Hills  [all]
@@ -150,6 +147,7 @@ FULL LIST (workshop ID, title, which versions use it):
 3825976597  Detailed Vanilla Models - Part 1: Lights & Bags  [all]
 3429790870  Tomb's Player Body Overhaul  [all]
 3828760645  Detailed Vanilla Models - 3D Gloves (for Tomb's Player Body)  [all]
+3820580321  Complete Vanilla Firearms Expansion  [all]
 2447729538  Fluffy Hair [B41 & B42]  [all]
 3813857786  Fletcher: Archery Overhaul  [all]
 3811677062  HydeCo. Beavers! 42.21.0  [all]

@@ -66,7 +66,6 @@ If you already had Java mods installed before adding this pack, ZombieBuddy will
 
 ## Known issues
 
-- Some GaelGunStore guns may turn invisible in first person with Viewpoint.
 - The Viewpoint add-ons 42.22 fix has only been tested in single player.
 - Laser sights sometimes need to be toggled off and on once.
 
