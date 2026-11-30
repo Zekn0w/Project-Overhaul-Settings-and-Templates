@@ -1,8 +1,9 @@
 PROJECT OVERHAUL - STEAM COLLECTION CONTENTS
 Collection: https://steamcommunity.com/sharedfiles/filedetails/?id=3832824182
-Total items: 174 (covers all 4 versions)
+Total items: 175 (covers all 4 versions)
 
 ADD TO THE COLLECTION:
+  3703597953  Vanilla Expanded Spawns - B42 MP
   3806944055  Project A-Life - Jeem Extension
   3839386402  Project A-life Voices
   3840033079  Project Viewpoint - 3D Doors, Gates & Garages v42.22 (Updated)
@@ -35,6 +36,7 @@ FULL LIST (workshop ID, title, which versions use it):
 2648152698  Improved Blood Effects  [all]
 3414634809  Spongie's Character Customisation  [all]
 3387071727  Louisville v42  [all]
+3703597953  Vanilla Expanded Spawns - B42 MP  [all]
 3171167894  that DAMN Library  [all]
 3566868353  '65 Pontiac Banshee  [all]
 3820938264  '67 Chevrolet Impala  [all]
