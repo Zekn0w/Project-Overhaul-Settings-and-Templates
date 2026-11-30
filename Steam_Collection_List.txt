@@ -1,6 +1,6 @@
 PROJECT OVERHAUL - STEAM COLLECTION CONTENTS
 Collection: https://steamcommunity.com/sharedfiles/filedetails/?id=3832824182
-Total items: 175 (covers all 4 versions)
+Total items: 174 (covers all 4 versions)
 
 ADD TO THE COLLECTION:
   3806944055  Project A-Life - Jeem Extension
@@ -18,6 +18,7 @@ REMOVE FROM THE COLLECTION:
   3841307078  Viewpoint x GoM [Guns of Marz] - Gunplay Patch
   3722064198  [42.21MP] Gunworks Framework
   3722134990  [42.22.2MP] GoM - Gunz of Marz
+  3837617201  VLS: Visible Laser Sights - Viewpoint & Isometric
   3680633169  Tactical Pistol Hold
   3677017550  Tactical Hold
   3807686870  [B42] ZombieBuddy Extensions
@@ -195,7 +196,6 @@ FULL LIST (workshop ID, title, which versions use it):
 3817294484  Viewpoint - Roofs (WIP)  [all]
 3821610732  3D TVs & Radios - Viewpoint  [all]
 3799596085  Visible Door Damage [B42 MP] - Viewpoint compatible  [all]
-3837617201  VLS: Visible Laser Sights - Viewpoint & Isometric  [all]
 3811483602  Zombie Dismemberment  [all]
 3778511497  Skully's Zombie Collision [B42.20+]  [all]
 3841767788  Build 42.22 Fix for Viewpoint Add-ons (Advanced Movement, Throwables, Recoil & ADS)  [all]
