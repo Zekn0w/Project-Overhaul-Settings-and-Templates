@@ -1,14 +1,15 @@
 PROJECT OVERHAUL - STEAM COLLECTION CONTENTS
 Collection: https://steamcommunity.com/sharedfiles/filedetails/?id=3832824182
-Total items: 175 (covers all 4 versions)
+Total items: 176 (covers all 4 versions)
 
 ADD TO THE COLLECTION:
   3703597953  Vanilla Expanded Spawns - B42 MP
   3806944055  Project A-Life - Jeem Extension
   3839386402  Project A-life Voices
   3840033079  Project Viewpoint - 3D Doors, Gates & Garages v42.22 (Updated)
-  3812612054  Project Viewpoint: Recoil & ADS
+  3816584372  Viewpoint Arsenal - ADS & Optics
   3841767788  Build 42.22 Fix for Viewpoint Add-ons (Advanced Movement, Throwables, Recoil & ADS)
+  3838784593  Farming Zone
   3812702301  Project Viewpoint: Advanced Movement
 
 REMOVE FROM THE COLLECTION:
@@ -140,7 +141,7 @@ FULL LIST (workshop ID, title, which versions use it):
 3843942344  Atmospherics (Project Viewpoint)  [all]
 3815014026  Viewpoint Compass  [all]
 3838190887  True Ballistics Unofficial Update  [all]
-3812612054  Project Viewpoint: Recoil & ADS  [all]
+3816584372  Viewpoint Arsenal - ADS & Optics  [all]
 3816442251  Viewpoint: Living Props  [all]
 3811141563  Source Movement for Viewpoint (Bhop)  [PO MP, PO SP]
 3823558761  Viewpoint - Wind Sway + Falling Leaves  [all]
@@ -201,5 +202,6 @@ FULL LIST (workshop ID, title, which versions use it):
 3811483602  Zombie Dismemberment  [all]
 3778511497  Skully's Zombie Collision [B42.20+]  [all]
 3841767788  Build 42.22 Fix for Viewpoint Add-ons (Advanced Movement, Throwables, Recoil & ADS)  [all]
+3838784593  Farming Zone  [all]
 3691686404  [B42] Living Hordes Beta 0.9 [Solo Only]  [PO SP, PO Light SP]
 3812702301  Project Viewpoint: Advanced Movement  [PO Light MP, PO Light SP]
